@@ -1,0 +1,501 @@
+{
+  "categories": [
+    "Бүх бүтээгдэхүүн",
+    "Уулын дугуй",
+    "Замын дугуй",
+    "Хотын дугуй",
+    "Gravel дугуй",
+    "Fixie дугуй",
+    "Хамгаалалт",
+    "Дугуйн эд анги",
+    "Хэрэгсэл",
+    "Дугуйн багаж"
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Trail X1",
+      "category": "Уулын дугуй",
+      "price": 1390000,
+      "oldPrice": 1590000,
+      "stock": 9,
+      "sku": "UP-001",
+      "tile": 0,
+      "badge": "Онцлох",
+      "color": "Orange / Black",
+      "description": "29″ дугуйтай, урд амортизатортой, уул болон шороон замын аялалд зориулсан загвар.",
+      "views": 1260,
+      "sold": 20,
+      "active": true
+    },
+    {
+      "id": 2,
+      "name": "Road Aero R2",
+      "category": "Замын дугуй",
+      "price": 1890000,
+      "oldPrice": 0,
+      "stock": 6,
+      "sku": "UP-002",
+      "tile": 1,
+      "badge": "Шинэ",
+      "color": "Deep Navy",
+      "description": "Хатуу хучилттай замд хурдтай, хөнгөн унахад зориулав. Drop bar жолоотой.",
+      "views": 1173,
+      "sold": 19,
+      "active": true
+    },
+    {
+      "id": 3,
+      "name": "Metro 7",
+      "category": "Хотын дугуй",
+      "price": 989000,
+      "oldPrice": 1090000,
+      "stock": 14,
+      "sku": "UP-003",
+      "tile": 2,
+      "badge": "Хямдрал",
+      "color": "Cream",
+      "description": "Өдөр тутмын зорчилтод зориулсан тав тухтай суудал, хотын замын загвар.",
+      "views": 1086,
+      "sold": 18,
+      "active": true
+    },
+    {
+      "id": 4,
+      "name": "Gravel Explore G1",
+      "category": "Gravel дугуй",
+      "price": 1790000,
+      "oldPrice": 0,
+      "stock": 5,
+      "sku": "UP-004",
+      "tile": 3,
+      "badge": "Шинэ",
+      "color": "Sage Green",
+      "description": "Хатуу хучилттай болон хайрган замд тохиромжтой өргөн дугуйтай gravel загвар.",
+      "views": 999,
+      "sold": 17,
+      "active": true
+    },
+    {
+      "id": 5,
+      "name": "City Track F1",
+      "category": "Fixie дугуй",
+      "price": 1190000,
+      "oldPrice": 0,
+      "stock": 7,
+      "sku": "UP-005",
+      "tile": 4,
+      "badge": "",
+      "color": "Blue",
+      "description": "Хотын fixed gear сонирхогчдод зориулсан энгийн, цэвэр минимал загвар.",
+      "views": 912,
+      "sold": 16,
+      "active": true
+    },
+    {
+      "id": 6,
+      "name": "Trail Ridge 29",
+      "category": "Уулын дугуй",
+      "price": 1290000,
+      "oldPrice": 1490000,
+      "stock": 3,
+      "sku": "UP-006",
+      "tile": 5,
+      "badge": "Хямдрал",
+      "color": "Burgundy",
+      "description": "Хөнгөн аялал, уулын замын өдөр тутмын хэрэглээнд тохирсон hardtail загвар.",
+      "views": 825,
+      "sold": 15,
+      "active": true
+    },
+    {
+      "id": 7,
+      "name": "Vent Air Helmet",
+      "category": "Хамгаалалт",
+      "price": 139000,
+      "oldPrice": 0,
+      "stock": 20,
+      "sku": "UP-007",
+      "tile": 6,
+      "badge": "",
+      "color": "Black",
+      "description": "Агааржуулалтын нүх бүхий тохируулгатай дугуйн дуулга.",
+      "views": 738,
+      "sold": 14,
+      "active": true
+    },
+    {
+      "id": 8,
+      "name": "Ride Grip Gloves",
+      "category": "Хамгаалалт",
+      "price": 49000,
+      "oldPrice": 0,
+      "stock": 25,
+      "sku": "UP-008",
+      "tile": 7,
+      "badge": "",
+      "color": "Black",
+      "description": "Алганы барилт сайтай, дугуйн аяллын бээлий.",
+      "views": 651,
+      "sold": 13,
+      "active": true
+    },
+    {
+      "id": 9,
+      "name": "Trail 29 Wheelset",
+      "category": "Дугуйн эд анги",
+      "price": 339000,
+      "oldPrice": 389000,
+      "stock": 6,
+      "sku": "UP-009",
+      "tile": 8,
+      "badge": "Хямдрал",
+      "color": "Black",
+      "description": "29 инчийн уулын дугуйн обудны жишиг иж бүрдэл.",
+      "views": 564,
+      "sold": 12,
+      "active": true
+    },
+    {
+      "id": 10,
+      "name": "Ride Multi Tool",
+      "category": "Дугуйн багаж",
+      "price": 39000,
+      "oldPrice": 0,
+      "stock": 18,
+      "sku": "UP-010",
+      "tile": 9,
+      "badge": "",
+      "color": "Black",
+      "description": "Замд авч явах жижиг хэмжээний олон үйлдэлт багаж.",
+      "views": 80,
+      "sold": 11,
+      "active": true
+    },
+    {
+      "id": 11,
+      "name": "Air Station Pump",
+      "category": "Дугуйн багаж",
+      "price": 89000,
+      "oldPrice": 0,
+      "stock": 12,
+      "sku": "UP-011",
+      "tile": 10,
+      "badge": "",
+      "color": "Black",
+      "description": "Даралт хэмжигчтэй дугуйн шалны насос.",
+      "views": 103,
+      "sold": 10,
+      "active": true
+    },
+    {
+      "id": 12,
+      "name": "Chain Care Oil",
+      "category": "Дугуйн багаж",
+      "price": 22000,
+      "oldPrice": 0,
+      "stock": 30,
+      "sku": "UP-012",
+      "tile": 11,
+      "badge": "",
+      "color": "Black",
+      "description": "Дугуйн гинжний арчилгаанд зориулсан тос.",
+      "views": 126,
+      "sold": 9,
+      "active": true
+    },
+    {
+      "id": 13,
+      "name": "Night Light Set",
+      "category": "Хэрэгсэл",
+      "price": 69000,
+      "oldPrice": 0,
+      "stock": 19,
+      "sku": "UP-013",
+      "tile": 12,
+      "badge": "",
+      "color": "Black",
+      "description": "Урд болон хойд гэрлийн иж бүрдэл.",
+      "views": 149,
+      "sold": 8,
+      "active": true
+    },
+    {
+      "id": 14,
+      "name": "Comfort Saddle",
+      "category": "Дугуйн эд анги",
+      "price": 79000,
+      "oldPrice": 0,
+      "stock": 7,
+      "sku": "UP-014",
+      "tile": 13,
+      "badge": "",
+      "color": "Black",
+      "description": "Өдөр тутмын аялалд зориулагдсан суудал.",
+      "views": 172,
+      "sold": 7,
+      "active": true
+    },
+    {
+      "id": 15,
+      "name": "Alloy Crankset",
+      "category": "Дугуйн эд анги",
+      "price": 159000,
+      "oldPrice": 0,
+      "stock": 4,
+      "sku": "UP-015",
+      "tile": 14,
+      "badge": "",
+      "color": "Silver",
+      "description": "Дугуйн дамжуулгын жишиг эд анги.",
+      "views": 195,
+      "sold": 6,
+      "active": true
+    },
+    {
+      "id": 16,
+      "name": "Adventure Frame Bag",
+      "category": "Хэрэгсэл",
+      "price": 69000,
+      "oldPrice": 0,
+      "stock": 15,
+      "sku": "UP-016",
+      "tile": 15,
+      "badge": "Шинэ",
+      "color": "Black",
+      "description": "Жижиг хэрэгсэл, утас болон эд зүйлсийг авч явах рамны цүнх.",
+      "views": 218,
+      "sold": 5,
+      "active": true
+    },
+    {
+      "id": 17,
+      "name": "Secure U-Lock",
+      "category": "Хэрэгсэл",
+      "price": 79000,
+      "oldPrice": 99000,
+      "stock": 16,
+      "sku": "UP-017",
+      "tile": 16,
+      "badge": "Хямдрал",
+      "color": "Black",
+      "description": "Хотод дугуйгаа түгжихэд зориулсан U хэлбэрийн цоож.",
+      "views": 241,
+      "sold": 4,
+      "active": true
+    },
+    {
+      "id": 18,
+      "name": "Drive Chain & Cassette",
+      "category": "Дугуйн эд анги",
+      "price": 149000,
+      "oldPrice": 0,
+      "stock": 10,
+      "sku": "UP-018",
+      "tile": 17,
+      "badge": "",
+      "color": "Silver",
+      "description": "Гинж болон кассетны жишиг иж бүрдэл.",
+      "views": 264,
+      "sold": 3,
+      "active": true
+    }
+  ],
+  "payments": [
+    {
+      "id": 1,
+      "name": "QPay",
+      "description": "Банкны апп ашиглан QR төлбөр хийх (туршилтын нөхцөл)",
+      "fee": 0,
+      "active": true
+    },
+    {
+      "id": 2,
+      "name": "Банкны шилжүүлэг",
+      "description": "Банкны шилжүүлгийн туршилтын сонголт.",
+      "fee": 0,
+      "active": true
+    },
+    {
+      "id": 3,
+      "name": "Хүргэлтээр төлөх",
+      "description": "Бараа хүлээн авахдаа төлөх.",
+      "fee": 0,
+      "active": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "UP-2048",
+      "customer": "Б. Тэмүүлэн",
+      "email": "temuulen@example.com",
+      "phone": "00000001",
+      "date": "2026-12-30",
+      "items": [
+        {
+          "id": 1,
+          "name": "Trail X1",
+          "price": 1390000,
+          "qty": 1
+        }
+      ],
+      "total": 1390000,
+      "payment": "QPay",
+      "status": "Хүргэгдсэн",
+      "paymentStatus": "Төлөгдсөн"
+    },
+    {
+      "id": "UP-2047",
+      "customer": "А. Номин",
+      "email": "nomin@example.com",
+      "phone": "00000002",
+      "date": "2026-12-30",
+      "items": [
+        {
+          "id": 7,
+          "name": "Vent Air Helmet",
+          "price": 139000,
+          "qty": 2
+        }
+      ],
+      "total": 278000,
+      "payment": "Банкны шилжүүлэг",
+      "status": "Бэлтгэж буй",
+      "paymentStatus": "Хүлээгдэж буй"
+    },
+    {
+      "id": "UP-2046",
+      "customer": "Г. Энхжин",
+      "email": "enkhjin@example.com",
+      "phone": "00000003",
+      "date": "2026-12-29",
+      "items": [
+        {
+          "id": 9,
+          "name": "Trail 29 Wheelset",
+          "price": 339000,
+          "qty": 1
+        }
+      ],
+      "total": 339000,
+      "payment": "QPay",
+      "status": "Шинэ",
+      "paymentStatus": "Хүлээгдэж буй"
+    },
+    {
+      "id": "UP-2045",
+      "customer": "О. Мөнх",
+      "email": "munkh@example.com",
+      "phone": "00000004",
+      "date": "2026-12-28",
+      "items": [
+        {
+          "id": 2,
+          "name": "Road Aero R2",
+          "price": 1890000,
+          "qty": 1
+        }
+      ],
+      "total": 1890000,
+      "payment": "QPay",
+      "status": "Хүргэгдсэн",
+      "paymentStatus": "Төлөгдсөн"
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "type": "Эвент",
+      "title": "Weekend Escape — дугуйн аялал",
+      "date": "2027-01-16",
+      "body": "Дугуйн аяллын жишиг эвент. Уулзах газар, цаг, замын маршрут, бүртгэлийн мэдээллийг эвент баталгаажсаны дараа оруулна.",
+      "image": "/images/journal.png",
+      "tile": 3,
+      "active": true
+    },
+    {
+      "id": 2,
+      "type": "Мэдээ",
+      "title": "Өөрт тохирох дугуйг хэрхэн сонгох вэ?",
+      "date": "2026-12-26",
+      "body": "Уулын, замын, gravel болон хотын дугуй тус бүр өөр хэрэглээнд зориулагдсан. Рамны хэмжээ, суудлын өндөр, дугуйн өргөнөө өөрийн зам, хэрэгцээнд тааруулж сонгоорой.",
+      "tile": 3,
+      "active": true
+    },
+    {
+      "id": 3,
+      "type": "Мэдээ",
+      "title": "Дугуйн арчилгааны 5 зөвлөмж",
+      "date": "2026-12-20",
+      "body": "Дугуйн даралт, тоормос, гинж, гэрэл болон бэхэлгээг аялал бүрийн өмнө шалгаж хэвшээрэй.",
+      "tile": 10,
+      "active": true
+    }
+  ],
+  "coupons": [
+    {
+      "id": 1,
+      "code": "UP10",
+      "percent": 10,
+      "active": true
+    }
+  ],
+  "pageViews": {
+    "Нүүр": 2506,
+    "Дэлгүүр": 2062,
+    "Бүтээгдэхүүний дэлгэрэнгүй": 1700,
+    "Эвент ба мэдээ": 609,
+    "Сагс": 375,
+    "Төлбөр": 193,
+    "Бидний тухай": 134,
+    "Хадгалсан": 66,
+    "Мэдээний дэлгэрэнгүй": 174
+  },
+  "daily": [
+    {
+      "label": "Дав",
+      "views": 345,
+      "sales": 840
+    },
+    {
+      "label": "Мяг",
+      "views": 458,
+      "sales": 1330
+    },
+    {
+      "label": "Лха",
+      "views": 390,
+      "sales": 1050
+    },
+    {
+      "label": "Пүр",
+      "views": 585,
+      "sales": 1680
+    },
+    {
+      "label": "Баа",
+      "views": 510,
+      "sales": 1330
+    },
+    {
+      "label": "Бям",
+      "views": 705,
+      "sales": 2170
+    },
+    {
+      "label": "Ням",
+      "views": 615,
+      "sales": 1820
+    }
+  ],
+  "settings": {
+    "storeName": "UP BIKE",
+    "email": "",
+    "phone": "",
+    "address": "Улаанбаатар, Монгол",
+    "delivery": 6000,
+    "freeDelivery": 350000,
+    "instagram": "https://www.instagram.com/up_bike_mongolia/",
+    "facebook": "https://www.facebook.com/profile.php?id=100065071240787"
+  }
+}
